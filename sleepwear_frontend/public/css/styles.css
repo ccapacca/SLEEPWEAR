@@ -1,0 +1,25 @@
+:root{
+  --primary:#1E3A8A;
+  --secondary:#60A5FA;
+  --gray-900:#111827;
+  --gray-600:#6B7280;
+  --gray-100:#F3F4F6;
+}
+body{font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", Arial, sans-serif;}
+.navbar-brand{font-weight:700; letter-spacing:.5px;}
+.hero{
+  background: url('/public/img/luna-1.jpg') center/cover no-repeat;
+  min-height: 60vh;
+  display:flex; align-items:center; color:#fff;
+  position:relative;
+}
+.hero::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.35);}
+.hero > .container{position:relative; z-index:2;}
+.btn-primary{background-color:var(--primary); border-color:var(--primary);}
+.btn-outline-light{border-color:#fff;color:#fff;}
+.badge-new{background:var(--secondary);}
+footer{background:var(--gray-900); color:#fff;}
+.card img{object-fit:cover; height:240px;}
+/* accessibility helpers */
+.skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden;}
+.skip-link:focus{left:1rem;top:1rem;width:auto;height:auto;background:#fff;padding:.5rem 1rem;z-index:1000;}

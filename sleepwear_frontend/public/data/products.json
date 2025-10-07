@@ -1,0 +1,184 @@
+[
+  {
+    "id": "luna",
+    "nombre": "Pijama \"Luna\" – Algodón suave",
+    "precio": 129.0,
+    "colores": [
+      "rosado",
+      "azul"
+    ],
+    "tallas": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "material": "95% algodón, 5% elastano",
+    "imagenes": [
+      "/public/img/luna-1.jpg"
+    ],
+    "categoria": "mujer",
+    "tags": [
+      "Nuevo"
+    ],
+    "descripcion": "Conjunto de algodón suave y respirable, ideal para dormir y relajarte en casa. Pretina elástica y costuras planas para mayor comodidad."
+  },
+  {
+    "id": "nube",
+    "nombre": "Set \"Nube\" – Modal premium (Unisex)",
+    "precio": 149.0,
+    "colores": [
+      "gris",
+      "azul"
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "material": "Modal premium",
+    "imagenes": [
+      "/public/img/nube-1.jpg"
+    ],
+    "categoria": "unisex",
+    "tags": [
+      "Más vendido"
+    ],
+    "descripcion": "Tela modal ultra suave con caída ligera. Perfecta para climas templados y noches de máximo confort."
+  },
+  {
+    "id": "amanecer",
+    "nombre": "Bata \"Amanecer\" – Polar ligero",
+    "precio": 139.0,
+    "colores": [
+      "beige"
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "material": "Polar ligero",
+    "imagenes": [
+      "/public/img/amanecer-1.jpg"
+    ],
+    "categoria": "accesorios",
+    "tags": [
+      "Invierno"
+    ],
+    "descripcion": "Bata ligera y abrigadora con bolsillos. Perfecta para mañanas frías."
+  },
+  {
+    "id": "bosque",
+    "nombre": "Pijama \"Bosque\" – Algodón orgánico (Hombre)",
+    "precio": 139.0,
+    "colores": [
+      "verde"
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "material": "Algodón orgánico",
+    "imagenes": [
+      "/public/img/bosque-1.jpg"
+    ],
+    "categoria": "hombre",
+    "tags": [
+      "Eco"
+    ],
+    "descripcion": "Confeccionada con algodón orgánico certificado. Suave con tu piel y con el planeta."
+  },
+  {
+    "id": "brisa",
+    "nombre": "Short set \"Brisa\" – Viscosa",
+    "precio": 109.0,
+    "colores": [
+      "celeste"
+    ],
+    "tallas": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "material": "Viscosa",
+    "imagenes": [
+      "/public/img/brisa-1.jpg"
+    ],
+    "categoria": "mujer",
+    "tags": [
+      "Temporada"
+    ],
+    "descripcion": "Set fresco de viscosa para noches cálidas. Top ligero y short con pretina elástica."
+  },
+  {
+    "id": "nocturna",
+    "nombre": "Pijama \"Nocturna\" – Satén",
+    "precio": 159.0,
+    "colores": [
+      "negro"
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L"
+    ],
+    "material": "Satén suave",
+    "imagenes": [
+      "/public/img/nocturna-1.jpg"
+    ],
+    "categoria": "mujer",
+    "tags": [
+      "Elegante"
+    ],
+    "descripcion": "Acabado satinado con tacto frío. Estilo clásico para descansar con elegancia."
+  },
+  {
+    "id": "pantuflas",
+    "nombre": "Pantuflas \"Cálidas\"",
+    "precio": 69.0,
+    "colores": [
+      "gris"
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L"
+    ],
+    "material": "Polar / goma EVA",
+    "imagenes": [
+      "/public/img/pantuflas-1.jpg"
+    ],
+    "categoria": "accesorios",
+    "tags": [
+      "Confort"
+    ],
+    "descripcion": "Suela antideslizante y forro suave. Tu aliado para el descanso."
+  },
+  {
+    "id": "antifaz",
+    "nombre": "Antifaz \"Sueño\"",
+    "precio": 29.0,
+    "colores": [
+      "azul"
+    ],
+    "tallas": [
+      "Única"
+    ],
+    "material": "Microfibra",
+    "imagenes": [
+      "/public/img/antifaz-1.jpg"
+    ],
+    "categoria": "accesorios",
+    "tags": [
+      "Relax"
+    ],
+    "descripcion": "Bloqueo de luz para un mejor descanso. Ajuste elástico."
+  }
+]
